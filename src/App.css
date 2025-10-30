@@ -1,0 +1,146 @@
+/* App.css - styles for Prakriti Checker */
+
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #e8f5e9, #b2dfdb);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-card {
+  background-color: #fff;
+  max-width: 880px;
+  width: 100%;
+  padding: 28px 36px;
+  border-radius: 14px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  color: #00796b;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.section {
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: 18px;
+  color: #004d40;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+  border-left: 4px solid #26a69a;
+  padding-left: 10px;
+}
+
+.traits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.trait-label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.trait-select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.trait-select:focus {
+  outline: none;
+  border-color: #26a69a;
+  box-shadow: 0 0 0 3px rgba(38, 166, 154, 0.08);
+}
+
+.button-row {
+  margin-top: 20px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.submit-btn {
+  background-color: #26a69a;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #00796b;
+}
+
+.reset-btn {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.result {
+  text-align: center;
+  border-top: 1px solid #eee;
+  margin-top: 22px;
+  padding-top: 18px;
+}
+
+.result-title {
+  color: #00796b;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.result-desc {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.scores {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.reflection {
+  margin-top: 12px;
+  background: #f6fffb;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e6f6ef;
+  color: #2e7d6d;
+  text-align: left;
+}
+
+@media (max-width: 640px) {
+  .form-card {
+    padding: 18px;
+  }
+  .title {
+    font-size: 20px;
+  }
+}
